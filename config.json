@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "configeecrypt",
+        "uuid": 18609372,
+        "checksum": "smvlmk"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
